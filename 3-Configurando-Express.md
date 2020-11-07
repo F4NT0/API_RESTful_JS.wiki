@@ -120,4 +120,4 @@ Com esse Middleware, se uma Requisição que não existe na API ou não foi impl
 
 # PRÓXIMO PASSO
 
-* [Configurando o Banco de Dados](4-Configurando-Banco-de-Dados.md)
+* [Configurando o Banco de Dados](4-Configurando-Banco-de-Dados).
