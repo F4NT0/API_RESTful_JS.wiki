@@ -48,7 +48,7 @@ const Sequelize = require("sequelize");
 
 ```javascript
 // Import do Sequelize do banco de dados
-const sequelize = require("../database/database");
+const sequelize = require("database/database");
 ```
 
 ### Iniciando o Model
@@ -64,7 +64,7 @@ Tudo isso será salvo dentro de uma Constante, que iremos definir como o nome do
 **Definindo o nome do Model**
 
 ```javascript
-const sequelize = require("../database/database");
+const sequelize = require("database/database");
 
 const Clients = sequelize.define("clients",{
     //...
@@ -175,7 +175,7 @@ module.exports = Clients;
 
 ```javascript
 const Sequelize = require("sequelize");
-const sequelize = require("../database/database");
+const sequelize = require("database/database");
 
 const Clients = sequelize.define("clients",{
     id: {

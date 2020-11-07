@@ -27,7 +27,7 @@
 
 **Na prática**
 
-<img src="../images/express/express-install.png">
+<img src="images/express/express-install.png">
 
 * a tag `--save` faz com que o Módulo seja configurado junto no package.json, evitando de ter que escrever manualmente.
 
@@ -86,7 +86,7 @@ const server = http.createServer(app);
 Cannot GET/
 ```
 
-<img src="../images/express/cannot-get.png">
+<img src="images/express/cannot-get.png">
 
 
 ### Desenvolvendo Middlewares com o Express
@@ -116,7 +116,7 @@ app.use((request,response,next) => {
 ```
 Com esse Middleware, se uma Requisição que não existe na API ou não foi implementada, ele vai enviar a mensagem _404 - Request not Found!_ que irá aparecer no Browser.
 
-<img src="../images/express/404.png">
+<img src="images/express/404.png">
 
 # PRÓXIMO PASSO
 

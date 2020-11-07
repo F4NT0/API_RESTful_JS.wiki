@@ -32,7 +32,7 @@ module.exports = Clients;
 Nome da Importação do Model no Controller:
 
 ```javascript
-const Clients = require("../Models/clientsModel");
+const Clients = require("Models/clientsModel");
 ```
 
 #### Utilizando o exports
@@ -100,7 +100,7 @@ exports.findOne = (request,response,next) => {
 
 ```javascript
 // o Import
-const Clients = require("../models/clientsModel");
+const Clients = require("models/clientsModel");
 
 exports.findOne = (request,response,next) => {
     const id = request.params.id;
@@ -177,7 +177,7 @@ exports.findAll = (request,response,next) => {
 * Agora vem uma parte bem complexa, iremos enviar com o _request_ para a nossa API valores do **limite de informações de uma pagina** e o **numero da pagina** como no exemplo abaixo:
 
 ```text
-localhost:3000/.../.../?limit=10&page=0
+localhost:3000/..?limit=10&page=0
 ```
 
 * Nesse exemplo simples, podemos ver que o parâmeto _limit_ envia um número, que é 10 e o parâmetro _page_ vai enviar um número também, que é 0. Esses parâmetros devem ser pegos pelo Método findAll e tratar eles, onde:
@@ -323,7 +323,7 @@ exports.findAll = (request,response,next) => {
 * Este Método ele é bem interessante e peculiar, porque com ele iremos criar um novo cliente e para isso nós iremos pegar um JSON com os dados necessários para criar um novo Cliente.
 * Como estamos usando o Postman para fazer as Requisições, ele vai nos ajudar a construir e enviar para a Requisição os dados, como no GIF abaixo de exemplo:
 
-<img src="../images/postman/json-entry-example.gif">
+<img src="images/postman/json-entry-example.gif">
 
 * Mas vamos começar pelo inicio, a estrutura base do Middleware:
 

@@ -140,7 +140,7 @@ Nesse momento, vamos chamar essa constante no import do arquivo _config.js_ dent
 ```javascript
 const enviroment = process.env.NODE_ENV || 'development';
 
-const config = require('../config.js')[enviroment];
+const config = require('config.js')[enviroment];
 ```
 
 Então, com a constante **config** posso pegar os dados que estão no arquivo _config.js_

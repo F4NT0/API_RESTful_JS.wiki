@@ -125,7 +125,7 @@ Pronto, com isso temos um Servidor da API, onde podemos fazer as requisições e
 
 * Abaixo, foi inciado o servidor e clicado no link, onde podemos ver nosso Hello World no Browser.
 
-<img src="../images/basic-explain/server-test.gif">
+<img src="images/basic-explain/server-test.gif">
 
 # PRÓXIMO PASSO
 

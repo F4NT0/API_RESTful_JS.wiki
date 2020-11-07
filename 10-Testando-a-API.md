@@ -97,13 +97,13 @@ npm test
 
 * Se tudo der certo, ele vai mostrar as seguintes informações:
 
-<img src="../images/script.png">
+<img src="images/script.png">
 
 ### Verificando o MySQL
 
 * Se o Servidor rodar direito como acima, ele vai criar a Tabela _clients_ com todos os dados definidos no Model _api/models/clientsModel.js_ e com isso também criando as colunas na Tabela, como mostra a imagem abaixo:
 
-<img src="../images/mysql/created-clients.png">
+<img src="images/mysql/created-clients.png">
 
 ### Colocando mensagem com URL
 
@@ -133,7 +133,7 @@ http://localhost:3000/
 
 * Então no nosso Postman, todas as Requisições irão começar com esse URL:
 
-<img src="../images/postman/etapa1-teste.png">
+<img src="images/postman/etapa1-teste.png">
 
 * Cada Requisição possui um caminho diferente, que estão definidos no arquivo routes da Tabela específica, além disso foi definido no arquivo _index.js_ que a rota principal inicial de todas as requisições é _/api_ portanto seguindo essa lógica abaixo tem uma tabela de todas as urls e o tipo de Requisição que deve ser usado no Postman:
 
@@ -155,15 +155,15 @@ Requisição|url dessa requisição|url completa
 * <code style="color: gold">POST</code> vai ser o nosso Primeiro teste devido que não temos dados dentro de nosso Banco de dados, portanto vamos criar um.
 * Primeira coisa é alterarmos o tipo de Requisição que vamos fazer no Postman, como no GIF abaixo:
 
-<img src="../images/postman/change-request-type.gif">
+<img src="images/postman/change-request-type.gif">
 
 * Agora iremos colocar a url definido para o POST: `http://localhost:3000/api/clients`:
 
-<img src="../images/postman/insert-url.gif">
+<img src="images/postman/insert-url.gif">
 
 * Este momento, iremos construir o JSON com os dados para colocarmos no nosso Banco de dados, onde para escrevermos o JSON, devemos ir na seguinte área do Postman:
 
-<img src="../images/postman/start-json.gif">
+<img src="images/postman/start-json.gif">
 
 * Nesse momento iremos colocar todos os dados necessários para criar um dado novo na nossa tabela, onde esses dados são:
 
@@ -174,21 +174,21 @@ name|String
 password|String
 access|Char
 
-<img src="../images/postman/json-writing.png">
+<img src="images/postman/json-writing.png">
 
 * Então quando clicarmos no botão **Send** ele vai enviar esses dados para a Tabela de clientes, como no exemplo completo abaixo:
 
 1) Primeiro iniciamos o Servidor:
 
-<img src="../images/postman/start-server.gif">
+<img src="images/postman/start-server.gif">
 
 2) Verificamos se foi criado a Tabela no nosso banco de dado selecionado:
 
-<img src="../images/postman/verify-table.gif">
+<img src="images/postman/verify-table.gif">
 
 3) Vamos no Postman, selecionamos a requisição como <code style="color: gold">POST</code>,colocamos a url desejada e adicionamos os dados que queremos adicionar no formato JSON, tendo todos os dados necessários colocados, então depois disso clicamos no botão **Send** e esperamos o código 201 como Resultado e a mensagem que definimos como resposta, no caso _Client Created_:
 
-<img src="../images/postman/post-created.gif">
+<img src="images/postman/post-created.gif">
 
 4) Se voltarmos ao Servidor, que está rodando no Terminal, iremos ver que existe uma nova linha nele dizendo:
 
@@ -198,7 +198,7 @@ Executing (default): INSERT INTO `clients` (`id`,`name`,`password`,`access`,`cre
 
 5) Então, agora indo novamente ao MySQL e reenviar a requisição de pegar os dados armazenados na Tabela, iremos ver que os dados entrado como JSON foram salvos no Banco:
 
-<img src="../images/postman/save-on-database.gif">
+<img src="images/postman/save-on-database.gif">
 
 **PRONTO** é assim que se faz para testar uma requisição, sendo nesse caso um <code style="color: gold">POST</code>
 
@@ -216,11 +216,11 @@ http://localhost:3000/api/clients/:id
 
 * Vamos então colocar essa url no Postman:
 
-<img src="../images/postman/get-url-inserted.png">
+<img src="images/postman/get-url-inserted.png">
 
 * No lugar aonde está escrito **:id** vamos colocar o ID que queremos pegar e clicar no botão **Send** como mostrado abaixo:
 
-<img src="../images/postman/get-test-postman.gif">
+<img src="images/postman/get-test-postman.gif">
 
 * Como foi mostrado acima, foi colocado o ID 1 no lugar da palavra id e mostra embaixo os parâmetros que estão sendo colocados na requisição e quando clicamos em **Send** ele vai pegar o parâmetro e vai retornar em formato JSON os dados do cliente daquele ID e com o Status de 200 OK, que significa que ele conseguiu encontrar e entregar os dados
 
@@ -231,7 +231,7 @@ http://localhost:3000/api/clients/:id
 * Para isso eu adicionei mais um cliente no banco de dados, para podermos ver todos os clientes existentes:
 * Abaixo um exemplo completo de tudo que fizemos no primeiro <code style="color: gold">POST</code>, para ficar bem apresentado:
 
-<img src="../images/postman/post-completo.gif">
+<img src="images/postman/post-completo.gif">
 
 * Agora, vamos pegar a url para a requisição de todos os dados da tabela:
 
@@ -241,11 +241,11 @@ http://localhost:3000/api/clients/
 
 * Agora iremos usar o pedido de requisição <code style="color: green">GET</code> de novo com essa url:
 
-<img src="../images/postman/getAll-completo.gif">
+<img src="images/postman/getAll-completo.gif">
 
 * Pronto! podemos ver todos os dados que existem dentro da tabela de clientes, onde se formos no nosso MySQL ele vai mostrar tanto o primeiro quanto o segundo que criamos para esse exemplo:
 
-<img src="../images/postman/check-database-getall.gif">
+<img src="images/postman/check-database-getall.gif">
 
 ---
 
@@ -263,11 +263,11 @@ http://localhost:3000/api/clients/:id
 
 * Abaixo um exemplo onde eu pego o id do segundo dado criado e altero os dados pelo Body em estilo JSON:
 
-<img src="../images/postman/put-test-completo.gif">
+<img src="images/postman/put-test-completo.gif">
 
 * Então, dessa forma quando eu pegar os dados de todos, vai mostrar as modificações:
 
-<img src="../images/postman/show-put-update.gif">
+<img src="images/postman/show-put-update.gif">
 
 ---
 
@@ -283,15 +283,15 @@ http://localhost:3000/api/clients/:id
 
 1) Vamos verificar os dados que temos:
 
-<img src="../images/postman/delete-verify-all.gif">
+<img src="images/postman/delete-verify-all.gif">
 
 2) Vamos pegar o url e chamar o modo <code style="color: red">DELETE</code>:
 
-<img src="../images/postman/delete-add-url.gif">
+<img src="images/postman/delete-add-url.gif">
 
 3) Vamos clicar em **Send** e ver se recebemos a mensagem de deletado com Sucesso!:
 
-<img src="../images/postman/delete-example-completo.gif">
+<img src="images/postman/delete-example-completo.gif">
 
 * Pronto! temos as verificações de todas as Requisições possíveis!
 
@@ -305,39 +305,39 @@ http://localhost:3000/api/clients/:id
 
 1) Criando uma nova Collection:
 
-<img src="../images/postman/criando-collection.gif">
+<img src="images/postman/criando-collection.gif">
 
 2) Vamos salvar a Requisição do <code style="color: gold">POST</code>
 
-<img src="../images/postman/Collection-post.gif">
+<img src="images/postman/Collection-post.gif">
 
 3) Vamos salvar a Requisição do <code style="color: green">GET ONE</code>
 
-<img src="../images/postman/Collection-getone.gif">
+<img src="images/postman/Collection-getone.gif">
 
 4) Vamos salvar a Requisição do <code style="color: blue">PUT</code>
 
-<img src="../images/postman/Collection-put.gif">
+<img src="images/postman/Collection-put.gif">
 
 5) Vamos salvar a Requisição do <code style="color: green">GET ALL</code>
 
-<img src="../images/postman/Collection-getall.gif">
+<img src="images/postman/Collection-getall.gif">
 
 6) Vamos salvar a Requisição do <code style="color: red">DELETE</code>
 
-<img src="../images/postman/Collection-delete.gif">
+<img src="images/postman/Collection-delete.gif">
 
 7) Depois de salvar todas as Requisições, vamos exportar a Collection para o nosso Repositório no Diretório _src/api/postman_
 
-<img src="../images/postman/export-collection.gif">
+<img src="images/postman/export-collection.gif">
 
 8) Quando quisermos utilizar essa Collection, só precisamos importar no Postman pegando do nosso Repositório:
 
-<img src="../images/postman/import-collection.gif">
+<img src="images/postman/import-collection.gif">
 
 Pronto! temos então nossas Requisições da Tabela clients feitas,funcionando e armazenadas em nosso Repositório para podermos usar quando quisermos!
 
-<img src="../images/postman/all-request-collection.png">
+<img src="images/postman/all-request-collection.png">
 
 ---
 

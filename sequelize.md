@@ -38,11 +38,11 @@
 
 ---
 
-<img src="../images/sequelize/sequelize-install.png">
+<img src="images/sequelize/sequelize-install.png">
 
 ---
 
-<img src="../images/sequelize/sequelize-cli-install.png">
+<img src="images/sequelize/sequelize-cli-install.png">
 
 ---
 

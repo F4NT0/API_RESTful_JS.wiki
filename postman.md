@@ -17,7 +17,7 @@
 
 # Como utilizar o Postman
 
-<img src="../images/logo-postman.png">
+<img src="images/logo-postman.png">
 
 * **Postman** é um programa que auxilia o Desenvolvedor a analisar e testar APIs RESTs na prática, executando as requisições criadas na API. Ele ajuda a testar requisições HTTP sem a necessidade de escrever muito código.
 
@@ -33,7 +33,7 @@
 
 * Para alterar o tema do Postman você deve abrir o programa, clicar na engrenagem na Direita, seleciona a aba _Themes_ e Selecionar o tema desejado, como no Gif abaixo:
 
-<img src="../images/postman/postman-theme.gif">
+<img src="images/postman/postman-theme.gif">
 
 ---
 
@@ -45,9 +45,9 @@
 
 Requisição|Explicação
 |---|---|
-<img src="../images/postman/get-postman.png" width="80"> |O Postman vai pegar da API os dados solicitados do banco de dados pela url configurada e vai retornar esses dados em um Formato JSON.
-<img src="../images/postman/post-postman.png" width="80">|Podemos criar pelo Postman um dado que vai ser adicionado ao banco de dados, onde fazemos isso em Formato JSON pelo próprio Postman, depois de colocados os dados necessários, enviamos o dado pela url configurada para ser adicionado dados ao banco de dados.
-<img src="../images/postman/put-postman.png" width="80">|Com o PUT iremos pegar um dado, normalmente pelo seu ID, e poderemos fazer modificações que quisermos, e depois iremos enviar essas modificações para a url configurada.
-<img src="../images/postman/delete-postman.png" width="80">|Com o DELETE iremos pegar um dado, normalmente pelo seu ID, e iremos deletar ele do Banco de dados permanentemente.
+<img src="images/postman/get-postman.png" width="80"> |O Postman vai pegar da API os dados solicitados do banco de dados pela url configurada e vai retornar esses dados em um Formato JSON.
+<img src="images/postman/post-postman.png" width="80">|Podemos criar pelo Postman um dado que vai ser adicionado ao banco de dados, onde fazemos isso em Formato JSON pelo próprio Postman, depois de colocados os dados necessários, enviamos o dado pela url configurada para ser adicionado dados ao banco de dados.
+<img src="images/postman/put-postman.png" width="80">|Com o PUT iremos pegar um dado, normalmente pelo seu ID, e poderemos fazer modificações que quisermos, e depois iremos enviar essas modificações para a url configurada.
+<img src="images/postman/delete-postman.png" width="80">|Com o DELETE iremos pegar um dado, normalmente pelo seu ID, e iremos deletar ele do Banco de dados permanentemente.
 
 ---

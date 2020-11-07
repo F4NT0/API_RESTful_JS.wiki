@@ -25,7 +25,7 @@
 
 ```javascript
 const express = require("express");
-const controller = require("../controllers/clientsController");
+const controller = require("controllers/clientsController");
 ```
 
 #### Criando um Router do Express
@@ -42,10 +42,10 @@ Existem 4 Tipos de Requisições HTTP que serão usados, onde utilizam verbos es
 
 Requisição|Explicação
 |---|---|
-<img src="../../images/postman/get-postman.png" width="100"> |GET serve para pegarmos informações de uma Rota
-<img src="../../images/postman/post-postman.png" width="100">|POST serve para publicarmos informações por uma Rota
-<img src="../../images/postman/put-postman.png" width="100">|PUT serve para atualizarmos informações de um dado a partir de um ID por exemplo
-<img src="../../images/postman/delete-postman.png" width="100">|DELETE serve para deletarmos um dado por uma Rota específica, onde iremos passar um Parâmetro por exemplo.
+<img src="images/postman/get-postman.png" width="100"> |GET serve para pegarmos informações de uma Rota
+<img src="images/postman/post-postman.png" width="100">|POST serve para publicarmos informações por uma Rota
+<img src="images/postman/put-postman.png" width="100">|PUT serve para atualizarmos informações de um dado a partir de um ID por exemplo
+<img src="images/postman/delete-postman.png" width="100">|DELETE serve para deletarmos um dado por uma Rota específica, onde iremos passar um Parâmetro por exemplo.
 
 Agora, utilizando as Funções do Express `get()` , `post()` , `put()` e `delete()` que foram possiveis de usar na constante _router_ que foi inicializado graças a Função `Router()`.
 
@@ -79,7 +79,7 @@ router.delete(...);
 
 ```javascript
 const express = require("express");
-const controller = require("../controllers/clientsController");
+const controller = require("controllers/clientsController");
 
 const router = express.Router();
 
@@ -96,7 +96,7 @@ router.get('/clients/:id',controller.findOne);
 
 ```javascript
 const express = require("express");
-const controller = require("../controllers/clientsController");
+const controller = require("controllers/clientsController");
 
 const router = express.Router();
 
@@ -112,7 +112,7 @@ router.get('/clients',controller.findAll);
 
 ```javascript
 const express = require("express");
-const controller = require("../controllers/clientsController");
+const controller = require("controllers/clientsController");
 
 const router = express.Router();
 
@@ -129,7 +129,7 @@ router.post('/clients',controller.create);
 
 ```javascript
 const express = require("express");
-const controller = require("../controllers/clientsController");
+const controller = require("controllers/clientsController");
 
 const router = express.Router();
 
@@ -144,7 +144,7 @@ router.put('/clients/:id',controller.update);
 
 ```javascript
 const express = require("express");
-const controller = require("../controllers/clientsController");
+const controller = require("controllers/clientsController");
 
 const router = express.Router();
 

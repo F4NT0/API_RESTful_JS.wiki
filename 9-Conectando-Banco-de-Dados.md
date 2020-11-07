@@ -151,7 +151,7 @@ sequelize.sync({force: true}).then(() => {
 1. Abra o MySQL e se logue no seu localhost ou no sistema que deseja.
 2. Após conectado, siga os passos abaixo para criar um `database` no MySQL:
 
-<img src="../images/mysql/database-create.gif">
+<img src="images/mysql/database-create.gif">
 
 * Como mostrado acima mais para o final, clique duas vezes encima do nome do database desejado, assim ele fica selecionado para receber os dados ou pedidos.
 

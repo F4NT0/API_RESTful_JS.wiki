@@ -24,5 +24,5 @@
 > npm install --save mysql2
 ```
 
-<img src="../images/mysql/install-mysql2.png">
+<img src="images/mysql/install-mysql2.png">
 
